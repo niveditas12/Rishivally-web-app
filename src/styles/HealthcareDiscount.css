@@ -1,0 +1,190 @@
+.consult-doctor {
+    --primary-color: #4CAF50;
+    --secondary-color: #2E7D32;
+    --accent-color: #FF9800;
+    --text-color: #333;
+    --light-gray: #f5f5f5;
+    --medium-gray: #e0e0e0;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+   
+  .popup-overlay.consult-doctor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+   
+  .consult-doctor .container {
+    background-color: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 0.5s ease-out;
+  }
+   
+  .consult-doctor .container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  }
+   
+  .consult-doctor .close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #666;
+    z-index: 1;
+  }
+   
+  .consult-doctor .discount-text {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-color);
+    font-weight: 500;
+  }
+   
+  .consult-doctor .highlight {
+    color: var(--primary-color);
+    font-weight: 600;
+  }
+   
+  .consult-doctor .code-box {
+    background-color: var(--light-gray);
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+    border: 2px dashed var(--primary-color);
+    transition: transform 0.3s ease;
+  }
+   
+  .consult-doctor .code-box:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+  }
+   
+  .consult-doctor .signup-text {
+    font-size: 0.95rem;
+    margin: 1.5rem 0;
+    color: #555;
+  }
+   
+  .consult-doctor .healthcare {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 1.5rem 0 0.5rem 0;
+    color: var(--secondary-color);
+    letter-spacing: 1px;
+  }
+   
+  .consult-doctor .call {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+    color: #666;
+    font-weight: 500;
+  }
+   
+  .consult-doctor .input-group {
+    position: relative;
+    margin: 1.5rem 0;
+  }
+   
+  .consult-doctor .phone-input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    border: 2px solid var(--medium-gray);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+   
+  .consult-doctor .phone-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+  }
+   
+  .consult-doctor .input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+  }
+   
+  .consult-doctor .btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 1rem;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+  }
+   
+  .consult-doctor .btn:hover {
+    background-color: var(--secondary-color);
+  }
+   
+  .consult-doctor .coupon-text {
+    font-size: 0.9rem;
+    margin-top: 1.5rem;
+    color: #666;
+    font-weight: 500;
+  }
+   
+  .consult-doctor .copy-message {
+    font-size: 0.8rem;
+    color: var(--primary-color);
+    margin-top: 0.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+   
+  .consult-doctor .copy-message.visible {
+    opacity: 1;
+  }
+   
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+   
+  @media (max-width: 480px) {
+    .consult-doctor .container {
+      padding: 1.5rem;
+      margin: 0 1rem;
+    }
+  }

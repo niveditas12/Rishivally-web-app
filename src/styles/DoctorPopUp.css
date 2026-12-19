@@ -1,0 +1,480 @@
+/* Overlay */
+.overlayss {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.overlayss.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Popup */
+.doc-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 480px;
+  max-height: 80vh;
+  overflow: hidden;
+}
+
+.doc-popup.doc-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.doc-popup-content {
+  position: relative;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-popup-title {
+  margin-bottom: 20px;
+  color: #2c5aa0;
+  font-size: 20px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* Search Container */
+.disease-search-container {
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.disease-search-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.disease-search-input:focus {
+  outline: none;
+  border-color: #2c5aa0;
+  box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.1);
+}
+
+/* Disease List Container */
+.disease-list-container {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 300px;
+  margin-bottom: 10px;
+}
+
+.disease-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.disease-item {
+  padding: 12px 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  background: white;
+  color: #495057;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.disease-item:hover {
+  border-color: #2c5aa0;
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
+
+/* Product List Container */
+.product-list-container {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 300px;
+  margin-bottom: 15px;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  gap: 12px;
+}
+
+.product-item:hover {
+  border-color: #2c5aa0;
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
+
+.product-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 12px;
+}
+
+.product-info {
+  flex: 1;
+  text-align: left;
+}
+
+.product-name {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 4px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.product-price {
+  font-weight: 600;
+  color: #2c5aa0;
+  font-size: 16px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #6c757d;
+  font-size: 14px;
+  margin-left: 8px;
+  font-weight: 400;
+}
+
+/* Proceed Container */
+.proceed-container {
+  flex-shrink: 0;
+  margin-top: 10px;
+}
+
+.doc-proceed-btn {
+  background-color: #28a745;
+  color: white;
+  width: 100%;
+  padding: 12px;
+}
+
+.doc-proceed-btn:hover:not(:disabled) {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.doc-proceed-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Buttons Container */
+.doc-buttons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.doc-btn {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.doc-medicine-btn {
+  background-color: #2c5aa0;
+  color: white;
+}
+
+.doc-medicine-btn:hover {
+  background-color: #1e3f73;
+  transform: translateY(-2px);
+}
+
+.doc-disease-btn {
+  background-color: #f8f9fa;
+  color: #2c5aa0;
+  border: 2px solid #2c5aa0;
+}
+
+.doc-disease-btn:hover {
+  background-color: #e9ecef;
+  transform: translateY(-2px);
+}
+
+.doc-login-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.doc-login-btn:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.doc-signup-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.doc-signup-btn:hover {
+  background-color: #138496;
+  transform: translateY(-2px);
+}
+
+/* Close and Back Buttons */
+.doc-close-btn {
+  position: absolute;
+  top: -6px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #6c757d;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.doc-close-btn:hover {
+  color: #495057;
+  background: #f8f9fa;
+}
+
+.doc-back-btn {
+  position: absolute;
+  top: -6px;
+  left: 10px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #6c757d;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.doc-back-btn:hover {
+  color: #495057;
+  background: #f8f9fa;
+}
+
+/* Scrollbar Styling */
+.disease-list-container::-webkit-scrollbar,
+.product-list-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.disease-list-container::-webkit-scrollbar-track,
+.product-list-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.disease-list-container::-webkit-scrollbar-thumb,
+.product-list-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.disease-list-container::-webkit-scrollbar-thumb:hover,
+.product-list-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.loading-text, .error-text, .no-results {
+  padding: 20px;
+  color: #6c757d;
+  font-style: italic;
+  text-align: center;
+}
+
+.error-text {
+  color: #dc3545;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .doc-popup {
+    width: 95%;
+    padding: 20px;
+    max-height: 85vh;
+  }
+  
+  .doc-popup-title {
+    font-size: 18px;
+  }
+  
+  .doc-btn {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+  
+  .disease-search-input {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  
+  .disease-item {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  
+  .product-item {
+    padding: 10px;
+    gap: 10px;
+  }
+  
+  .product-image {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .product-name {
+    font-size: 13px;
+  }
+  
+  .product-price {
+    font-size: 14px;
+  }
+  
+  .disease-list-container,
+  .product-list-container {
+    max-height: 250px;
+  }
+}
+
+/* Add these new styles to your existing DoctorPopUp.css */
+
+.selected-products-count {
+  background: #e3f2fd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #2c5aa0;
+}
+
+.product-item.selected {
+  border-color: #28a745;
+  background-color: #f8fff8;
+}
+
+.selection-indicator {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: #28a745;
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.product-image {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.selected-products-preview {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.selected-product-preview {
+  padding: 5px 0;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 14px;
+}
+
+.selected-product-preview:last-child {
+  border-bottom: none;
+}
+
+/* Update existing styles for better selection visibility */
+.product-item {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}

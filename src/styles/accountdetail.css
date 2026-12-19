@@ -1,0 +1,72 @@
+.acc-wrapper {
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.acc-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.acc-order-summary .acc-order-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.acc-summary-details {
+  text-align: right;
+  color: #6c757d;
+}
+
+.table-bg {
+  background-color: #f4f43e !important;
+}
+
+.acc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.acc-grid-full-width {
+  grid-column: 1 / -1;
+}
+
+.acc-customer-info p,
+.acc-payment-info div {
+  margin: 10px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.acc-order-items table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.acc-order-items th {
+  background-color: #e9ecff;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+}
+
+.acc-order-items td {
+  padding: 10px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+}
+
+.acc-payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}

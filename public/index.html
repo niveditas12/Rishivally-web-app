@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <link rel="icon" href="/Logoupdated.png" />
+  <title>Discover the Power of Ayurveda with Rishivally Herbals: Natural Health Supplements Crafted to Boost Immunity,
+    Improve Digestion, and Support Wellness with 100% Herbal Ingredients and Proven Ayurvedic Formulations</title>
+        <script src="//code.tidio.co/shyhkkice2nplzncxpni4cuaplozkkni.js" async></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <meta name="description"
+    content="Rishivally Herbals offers a range of natural health supplements rooted in the ancient science of Ayurveda.
+Made with 100% herbal ingredients, their products aim to boost immunity, improve digestion, and support overall wellness.
+Trusted for purity and effectiveness, Rishivally Herbals promotes a healthier lifestyle through sustainable and side-effect-free solutions." />
+  <meta name="keywords" content="" />
+</head>
+
+<body>
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <div id="root"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      fetch('https://web.rishivallyherbals.com/api/web/static_get')
+        .then(response => response.json())
+        .then(data => {
+          if (data.status && data.data) {
+            const favicon = document.querySelector('link[rel="icon"]');
+            if (data.data.favicon) {
+              favicon.setAttribute('href', data.data.favicon);
+            }
+
+            if (data.data.website_title) {
+              document.title = data.data.website_title;
+            }
+
+            if (data.data.website_description) {
+              let metaDesc = document.querySelector('meta[name="description"]');
+              if (!metaDesc) {
+                metaDesc = document.createElement('meta');
+                metaDesc.name = 'description';
+                document.head.appendChild(metaDesc);
+              }
+              metaDesc.content = data.data.website_description;
+            }
+
+            if (data.data.website_keywords) {
+              let metaKeywords = document.querySelector('meta[name="keywords"]');
+              if (!metaKeywords) {
+                metaKeywords = document.createElement('meta');
+                metaKeywords.name = 'keywords';
+                document.head.appendChild(metaKeywords);
+              }
+              metaKeywords.content = data.data.website_keywords;
+            }
+          }
+        })
+        .catch(error => {
+          console.error('Error fetching dynamic content:', error);
+        });
+    });
+  </script>
+
+  <script src="./js/index.min.js"></script>
+  <script src="./js/post.min.js"></script>
+  <script src="./js/shop.min.js"></script>
+  <script src="./js/compare.min.js"></script>
+</body>
+
+</html>

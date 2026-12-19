@@ -1,0 +1,228 @@
+:root {
+    --sign-primary: #2a5e31;
+    --sign-primary-light: #3a7d44;
+    --sign-secondary: #e8b959;
+    --sign-text: #333;
+    --sign-text-light: #666;
+    --sign-light-bg: #f8f5f0;
+    --sign-white: #ffffff;
+    --sign-border: #d9d2c5;
+}
+
+.sign-body {
+    /* font-family: 'Poppins', sans-serif; */
+    color: var(--sign-text);
+    background-color: var(--sign-light-bg);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    min-height: 1100px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sign-hero {
+    background: linear-gradient(rgba(42, 94, 49, 0.8), rgba(42, 94, 49, 0.8)), url(https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sign-logo {
+    /* font-family: 'Playfair Display', serif; */
+    font-weight: 600;
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+}
+
+.sign-hero-content {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.sign-hero h1 {
+    /* font-family: 'Playfair Display', serif; */
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+    color: #fff;
+}
+
+.sign-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.sign-benefits {
+    margin-top: 3rem;
+    list-style: none;
+}
+
+.sign-benefits li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.sign-benefits i {
+    margin-right: 1rem;
+    color: var(--sign-secondary);
+    font-size: 1.2rem;
+}
+
+.sign-form-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sign-form-header {
+    margin-bottom: 2.5rem;
+}
+
+.sign-form-header h2 {
+    /* font-family: 'Playfair Display', serif; */
+    font-size: 2rem;
+    color: var(--sign-primary);
+    margin-bottom: 0.5rem;
+}
+
+.sign-form-header p {
+    color: var(--sign-text-light);
+}
+
+.sign-form-group {
+    margin-bottom: 0.5rem;
+}
+
+.sign-form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--sign-text);
+}
+
+.sign-input-wrapper {
+    position: relative;
+}
+
+.sign-form-group input {
+    width: 100%;
+    padding: 1rem 1rem 1rem 1rem;
+    border: 1px solid var(--sign-border);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: var(--sign-white);
+}
+
+.sign-form-group input:focus {
+    outline: none;
+    border-color: var(--sign-primary-light);
+    box-shadow: 0 0 0 3px rgba(58, 125, 68, 0.1);
+}
+
+.sign-input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--sign-text-light);
+}
+
+.sign-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--sign-primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+.sign-btn:hover {
+    background-color: var(--sign-primary-light);
+    transform: translateY(-2px);
+}
+
+.sign-login-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--sign-text-light);
+}
+
+.sign-login-link a {
+    color: var(--sign-primary);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.sign-login-link a:hover {
+    text-decoration: underline;
+}
+
+.sign-terms {
+    font-size: 0.8rem;
+    color: var(--sign-text-light);
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.sign-terms a {
+    color: var(--sign-primary);
+    text-decoration: none;
+}
+
+.sign-terms a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sign-body {
+        grid-template-columns: 1fr;
+    }
+
+    .sign-hero {
+        display: none;
+    }
+
+    .sign-form-container {
+        padding: 2rem;
+    }
+}
+
+/* Add these to your existing SignUp.css */
+
+.sign-required {
+    color: #ff4444;
+}
+
+.sign-error-input {
+    border-color: #ff4444 !important;
+}
+
+.sign-error-text {
+    color: #ff4444;
+    font-size: 0.8rem;
+    margin-top: 0.3rem;
+    display: block;
+}
+
+.sign-btn:disabled {
+    background-color: #cccccc !important;
+    cursor: not-allowed;
+    transform: none !important;
+}
